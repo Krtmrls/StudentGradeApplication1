@@ -1,0 +1,10 @@
+C:\Users\morales.415836\source\repos\StudentGradeApplication\StudentGradeApplication\bin\Debug\StudentGradeApplication.exe.config
+C:\Users\morales.415836\source\repos\StudentGradeApplication\StudentGradeApplication\bin\Debug\StudentGradeApplication.exe
+C:\Users\morales.415836\source\repos\StudentGradeApplication\StudentGradeApplication\bin\Debug\StudentGradeApplication.pdb
+C:\Users\morales.415836\source\repos\StudentGradeApplication\StudentGradeApplication\obj\Debug\StudentGradeApplication.csproj.AssemblyReference.cache
+C:\Users\morales.415836\source\repos\StudentGradeApplication\StudentGradeApplication\obj\Debug\StudentGradeApplication.Name.resources
+C:\Users\morales.415836\source\repos\StudentGradeApplication\StudentGradeApplication\obj\Debug\StudentGradeApplication.Properties.Resources.resources
+C:\Users\morales.415836\source\repos\StudentGradeApplication\StudentGradeApplication\obj\Debug\StudentGradeApplication.csproj.GenerateResource.cache
+C:\Users\morales.415836\source\repos\StudentGradeApplication\StudentGradeApplication\obj\Debug\StudentGradeApplication.csproj.CoreCompileInputs.cache
+C:\Users\morales.415836\source\repos\StudentGradeApplication\StudentGradeApplication\obj\Debug\StudentGradeApplication.exe
+C:\Users\morales.415836\source\repos\StudentGradeApplication\StudentGradeApplication\obj\Debug\StudentGradeApplication.pdb
